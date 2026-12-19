@@ -34,7 +34,11 @@ elbow, 24 hours, stop if it itches or reddens) and add flame and
 broken-skin warnings in the same breath; close by saying plainly
 that this is an inspired-by kitchen blend, not a replica, so no
 claim overreaches. Second revision trims adjectives until every
-sentence either weighs, mixes, waits, or warns.
+sentence either weighs, mixes, waits, or warns. Third revision,
+after running the entry and re-reading it as a first-timer: the
+alcohol line now names the strength to buy (190-proof ethanol),
+because "perfumer's alcohol" alone sends a beginner to the wrong
+shelf, and the batch still totals exactly 30.0 g.
 """
 
 import os
@@ -46,7 +50,7 @@ RECIPE = (
     "Weigh on a 0.1 g scale: vanilla absolute 1.0 g, coffee absolute "
     "0.8 g, patchouli oil 0.6 g, cedarwood oil 0.5 g, jasmine "
     "absolute 0.5 g, orange blossom absolute 0.5 g, pear accord "
-    "0.4 g, pink pepper oil 0.2 g, perfumer's alcohol 25.5 g. "
+    "0.4 g, pink pepper oil 0.2 g, perfumer's alcohol (190-proof ethanol) 25.5 g. "
     "Put the vanilla, patchouli and cedar in a clean glass bottle, "
     "add coffee, jasmine and orange blossom, then pear and pink "
     "pepper last. Pour in the alcohol, cap, and shake 30 seconds. "
